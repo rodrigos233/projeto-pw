@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:weight@100;200;300;400;500;600;700;800&display=swap");
+
+h1{
+    font-family: "Consolas", "Menlo", "Courier", monospace;
+    color: red;
+}
+.masthead {
+    height: 100vh;
+    min-height: 500px;
+    background-image: url('https://source.unsplash.com/BtbjCFUvBXs/1920x1080');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+body{
+    background-color:#eee;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+}
+
+.height{
+    height: 100vh;
+}
+
+
+.search{
+    position: relative;
+    box-shadow: 0 0 40px rgba(51, 51, 51, .1);
+
+}
+
+.search input{
+
+    height: 60px;
+    text-indent: 25px;
+    border: 2px solid #d6d4d4;
+
+
+}
+
+.search input:focus{
+
+    box-shadow: none;
+    border: 2px solid blue;
+
+
+}
+
+.search .fa-search{
+
+    position: absolute;
+    top: 20px;
+    left: 16px;
+
+}
+
+/* Dashboard */
+.dashboard-title-container{
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.dashboard-events-container{
+    width: 25%;
+}
+
+.dashboard-events-container form{
+    display: inline-block;
+}
+
+/* Edit page */
+.img-preview{
+    width: 150px;
+    margin-top: 20px;
+}
